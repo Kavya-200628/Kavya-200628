@@ -1,10 +1,12 @@
 # Kavya Sathyanathan — Personal Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-63B3D1?style=for-the-badge)](https://kavya-200628.github.io/portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/🌐%20Live%20Portfolio-Visit%20Site-63B3D1?style=for-the-badge)](https://kavya-200628.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-Kavya--200628-1C304B?style=for-the-badge&logo=github&logoColor=8ADCF2)](https://github.com/Kavya-200628)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kavya%20S-1C304B?style=for-the-badge&logo=linkedin&logoColor=63B3D1)](https://linkedin.com/in/kavya-s-80a306291)
 
-Personal portfolio website of **Kavya Sathyanathan (Kavya S)** — a **B.E. Electrical and Electronics Engineering** undergraduate at **Knowledge Institute of Technology (KIOT), Salem** (Class of 2027, CGPA **8.64**) and **Secretary of the EEE Department Association**, bridging software development with hardware and electronics engineering.
+Electrical and Electronics Engineering undergraduate at **Knowledge Institute of Technology (KIOT), Salem** (Class of 2027, CGPA **8.64**) and **Secretary of the EEE Department Association**, bridging software development with hardware and electronics engineering.
+
+**[🚀 Open Live Portfolio Website](https://kavya-200628.github.io/portfolio/)**
 
 - **Live Website:** [https://kavya-200628.github.io/portfolio/](https://kavya-200628.github.io/portfolio/)
 - **Location:** Dharmapuri, Tamil Nadu, India
@@ -31,16 +33,16 @@ Built with HTML, Tailwind CSS, Lucide Icons, and custom CSS tokens using a calm 
 
 ## Featured & Highlighted Projects
 
-- **Jovi Personal AI Assistant**
-- **Finance Management App**
-- **RFID Student Attendance System**
-- **Human-Detecting Drone**
-- **Obstacle-Detecting Smart Car**
-- **MATLAB App Usage vs Battery Drain Analysis**
-- **Coin Detection-Based Mobile Charging System**
-- **Wireless Charging of Electronic Devices**
+- [Jovi Personal AI Assistant](https://github.com/Kavya-200628)
+- [Finance Management App](https://github.com/Kavya-200628/finance-management-app)
+- [RFID Student Attendance System](https://github.com/Kavya-200628)
+- [Human-Detecting Drone](https://github.com/Kavya-200628)
+- [Obstacle-Detecting Smart Car](https://github.com/Kavya-200628)
+- [MATLAB App Usage vs Battery Drain Analysis](https://github.com/Kavya-200628)
+- [Coin Detection-Based Mobile Charging System](https://github.com/Kavya-200628)
+- [Wireless Charging of Electronic Devices](https://github.com/Kavya-200628)
 
-Explore code and repositories on [GitHub (`@Kavya-200628`)](https://github.com/Kavya-200628).
+Explore all repositories on [GitHub (`@Kavya-200628`)](https://github.com/Kavya-200628).
 
 ---
 
